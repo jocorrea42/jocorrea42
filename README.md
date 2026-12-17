@@ -87,11 +87,6 @@
 </p>
 
 
-<!-- 🎞️ ANIMATED GIF DECORATIONS -->
-<p align="left">
-  <img src="https://github.com/jocorrea42/jocorrea42/blob/main/gifs/cyber-line.gif?raw=true" width="100%" alt="divider" />
-</p>
-
 <!-- 🧩 QUOTE -->
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&animation=grow_out_in&quoteCategory=programming" alt="Quote" />
@@ -99,11 +94,20 @@
 
 ---
 <picture>
-  <img align="left" src="https://github.com/jocorrea42/jocorrea42/blob/main/5TMy.gif?raw=true" width="150" heigt="150" />
+  <img align="left" src="https://github.com/jocorrea42/jocorrea42/blob/main/5TMy.gif?raw=true" width="150" height="150" />
 </picture>
+
+## 🚀 Projects
+
+- 🧭 **[COMMON-CORE](https://github.com/jocorrea42/COMMON-CORE)** — index of my 42 Barcelona Common Core projects, organised by circles.
+- 🏓 **[ft_transcendence](https://github.com/jocorrea42/Transcendence1)** — full-stack Django + vanilla JS SPA: OTP/OAuth 42 auth, friends & presence, Pong and tournaments with Docker.
+- 🐚 **[minishell](https://github.com/jocorrea42/minishell)** — a Unix shell in C: parsing, pipes, redirections and builtins.
+- 🎮 **[cub3d](https://github.com/jocorrea42/cub3d)** — Wolfenstein-style raycasting engine in C.
+- 🐳 **[inception](https://github.com/jocorrea42/inception)** — Docker infrastructure: NGINX, WordPress and MariaDB.
+
 <!-- 🐍 SNAKE -->
-<p align="righ">
-  <picture align="righ">
+<p align="right">
+  <picture align="right">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jocorrea42/jocorrea42/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jocorrea42/jocorrea42/output/github-contribution-grid-snake.svg" />
     <img alt="snake animation" src="https://raw.githubusercontent.com/jocorrea42/jocorrea42/output/github-contribution-grid-snake-dark.svg" />
