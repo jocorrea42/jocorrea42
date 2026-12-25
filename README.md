@@ -36,6 +36,13 @@
   <a href="https://www.linkedin.com/in/jrcorrearodriguez/"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
+## 🔗 My projects
+
+- 🌐 Portfolio: https://jocorrea42.github.io/
+- 🧾 FinanzasClarasES — Spanish Excel templates: https://payhip.com/finanzasconmuse
+- 📌 Pinterest: https://es.pinterest.com/finanzasconmuse/
+- 🎮 itch.io games and tools: https://finanzasconmuse.itch.io/
+
 ---
 
 <br>
